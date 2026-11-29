@@ -48,6 +48,11 @@ export const routes: Routes = [
         canActivate: [userGuard],
         title: 'Users',
       },
+      {
+        path: 'test',
+        loadComponent: () => import('./views/test/test.component').then((m) => m.TestComponent),
+        title: 'test',
+      },
     ],
   },
   {

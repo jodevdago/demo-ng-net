@@ -26,6 +26,7 @@ export class SidenavComponent {
   routeLinksAdmin = [
     { link: './tickets', name: 'Tickets', icon: 'view_agenda' },
     { link: './users', name: 'Users', icon: 'supervised_user_circle' },
+    { link: './test', name: 'test', icon: 'setting' },
   ];
 
   routeLinks = [{ link: './tickets', name: 'Tickets', icon: 'view_agenda' }];
